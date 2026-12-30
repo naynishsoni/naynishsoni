@@ -6,7 +6,7 @@ I’m a computer science graduate based in Indore, India. I build web apps that 
 
 ## Selected work
 
-### [RaktKan — finding nearby blood donors](https://github.com/naynishsoni/Projects#raktkan--blood-donor-search)
+### [RaktKan — finding nearby blood donors](https://github.com/naynishsoni/RaktKan)
 
 A recipient needs a short list of people they can contact. RaktKan filters registered donors by blood group, calculates distance from the recipient and maps matches within 50 km. Donors still need to confirm availability.
 
@@ -14,9 +14,10 @@ A recipient needs a short list of people they can contact. RaktKan filters regis
 
 | Project | What to explore |
 | --- | --- |
+| [Curo](https://github.com/naynishsoni/Curo) | A Django prototype combining Gemini chat, task tracking and two scikit-learn prediction demos. |
 | [AI experiments](https://github.com/naynishsoni/Projects) | Two Python and Streamlit prototypes exploring 3D game level generation and crop-specific question answering. Source available as ZIP archives. |
 | [Consultancy website](https://github.com/naynishsoni/Consultancy-) | A React site backed by an Express API. The admin dashboard manages project images, testimonials and enquiries. |
-| [NeoVaccineMate](https://github.com/naynishsoni/NeoVaccineMate) | A design overview of how one parent account can manage separate vaccination records for siblings. |
+| [NeoVaccineMate](https://github.com/naynishsoni/NeoVaccineMate) | A React and Express application that keeps vaccination records separate for siblings under one parent account. |
 
 ## What I’m exploring
 
