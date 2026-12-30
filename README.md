@@ -1,16 +1,23 @@
-## Hi there 👋
+# Naynish Soni
 
-<!--
-**naynishsoni/naynishsoni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Python developer · Django · Applied machine learning**
 
-Here are some ideas to get you started:
+I’m a computer science graduate based in Indore, India. I build web apps that help people find what they need, from nearby blood donors to a child's vaccination history. I’m looking for junior Python backend and machine learning roles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+### [RaktKan — finding nearby blood donors](https://github.com/naynishsoni/Projects#raktkan--blood-donor-search)
+
+A recipient needs a short list of people they can contact. RaktKan filters registered donors by blood group, calculates distance from the recipient and maps matches within 50 km. Donors still need to confirm availability.
+
+`Python` `Django` `SQLite` `geopy` `Leaflet`
+
+| Project | What to explore |
+| --- | --- |
+| [AI experiments](https://github.com/naynishsoni/Projects) | Two Python and Streamlit prototypes exploring 3D game level generation and crop-specific question answering. Source available as ZIP archives. |
+| [Consultancy website](https://github.com/naynishsoni/Consultancy-) | A React site backed by an Express API. The admin dashboard manages project images, testimonials and enquiries. |
+| [NeoVaccineMate](https://github.com/naynishsoni/NeoVaccineMate) | A design overview of how one parent account can manage separate vaccination records for siblings. |
+
+## What I’m exploring
+
+I use pandas and scikit-learn to explore how data quality affects predictions. Two questions I want to test next are whether live queue data improves wait estimates and how to match supplier listings when names and pack sizes differ.
