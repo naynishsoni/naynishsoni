@@ -2,23 +2,18 @@
 
 **Python developer · Django · Applied machine learning**
 
-I’m a computer science graduate based in Indore, India. I build web apps that help people find what they need, from nearby blood donors to a child's vaccination history. I’m looking for junior Python backend and machine learning roles.
+I’m a computer science graduate in Indore, India, looking for junior backend and machine learning roles. I build web applications with Python and SQL, with a focus on search, data processing and integrating ML models into Django.
 
-## Selected work
+## Selected projects
 
-### [RaktKan — finding nearby blood donors](https://github.com/naynishsoni/RaktKan)
+### [RaktKan](https://github.com/naynishsoni/RaktKan) · Location-based donor search
 
-A recipient needs a short list of people they can contact. RaktKan filters registered donors by blood group, calculates distance from the recipient and maps matches within 50 km. Donors still need to confirm availability.
+A recipient can filter registered donors by blood group and find matches within 50 km. The [search view](https://github.com/naynishsoni/RaktKan/blob/main/recipients/views.py) combines Django queries with distance calculations using geopy.
 
-`Python` `Django` `SQLite` `geopy` `Leaflet`
+### [Curo](https://github.com/naynishsoni/Curo) · Machine learning in Django
 
-| Project | What to explore |
-| --- | --- |
-| [Curo](https://github.com/naynishsoni/Curo) | A Django prototype combining Gemini chat, task tracking and two scikit-learn prediction demos. |
-| [AI experiments](https://github.com/naynishsoni/Projects) | Two Python and Streamlit prototypes exploring 3D game level generation and crop-specific question answering. Source available as ZIP archives. |
-| [Consultancy website](https://github.com/naynishsoni/Consultancy-) | A React site backed by an Express API. The admin dashboard manages project images, testimonials and enquiries. |
-| [NeoVaccineMate](https://github.com/naynishsoni/NeoVaccineMate) | A React and Express application that keeps vaccination records separate for siblings under one parent account. |
+A student prototype that combines Gemini chat, task tracking and two scikit-learn demos. The [Django views](https://github.com/naynishsoni/Curo/blob/main/chat/views.py) handle chat requests, task commands and model inputs.
 
-## What I’m exploring
+### [NeoVaccineMate](https://github.com/naynishsoni/NeoVaccineMate) · Family vaccination records
 
-I use pandas and scikit-learn to explore how data quality affects predictions. Two questions I want to test next are whether live queue data improves wait estimates and how to match supplier listings when names and pack sizes differ.
+A parent can manage separate records for multiple children under one account. The [React client](https://github.com/naynishsoni/NeoVaccineMate/tree/main/client) connects to an [Express API](https://github.com/naynishsoni/NeoVaccineMate/tree/main/server) backed by MongoDB.
